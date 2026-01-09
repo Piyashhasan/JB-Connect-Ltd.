@@ -1,37 +1,36 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+**[Live link](https://jb-connect-ltd.netlify.app/)**
 
-## Getting Started
+## **Project Title**
 
-First, run the development server:
+JB Connect Ltd. It's a Frontend UI design.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## **Project Feature**
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+- Responsive Design:
+  - Built mobile-first using Tailwind CSS breakpoints, ensuring seamless layout adaptation across smartphones, tablets, and desktops.
+- Cross-Browser Compatibility:
+  - Fully tested on Chrome, Firefox, Safari, and Edge to ensure consistent UI, typography, and interactions across modern browsers.
+- Flexible Layouts:
+  - Utilizes Flexbox and CSS Grid for structured sections, enabling dynamic content alignment and responsive grids for cards, services, and profile sections.
+- Reusable Components:
+  - Modular React components for buttons, cards, and sections, allowing easy updates and consistent styling throughout the landing page.
+- Performance & SEO Optimized:
+  - Next.js server-side rendering, optimized images with the Image component, semantic HTML, and lightweight Tailwind CSS classes for fast loading and SEO friendliness.
+- Integrated with RTK Query for making API requests and handling server-side data.
+- Interactive UI Enhancements:
+  - Smooth hover, focus, and transition effects using Tailwind utilities, improving user engagement while maintaining a modern and professional look.
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+## **Technologies Used**
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- HTML.
+- CSS.
+- Tailwind CSS.
+- JavaScript.
+- Next Js.
 
-## Learn More
+## **Project setup**
 
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
-# JB-Connect-Ltd.
+- Clone the project.
+- cd "your-project-folder"
+- pnpm install
+- pnpm dev
