@@ -16,7 +16,6 @@ JB Connect Ltd. It's a Frontend UI design.
   - Modular React components for buttons, cards, and sections, allowing easy updates and consistent styling throughout the landing page.
 - Performance & SEO Optimized:
   - Next.js server-side rendering, optimized images with the Image component, semantic HTML, and lightweight Tailwind CSS classes for fast loading and SEO friendliness.
-- Integrated with RTK Query for making API requests and handling server-side data.
 - Interactive UI Enhancements:
   - Smooth hover, focus, and transition effects using Tailwind utilities, improving user engagement while maintaining a modern and professional look.
 
