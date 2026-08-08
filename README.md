@@ -1,8 +1,8 @@
-**[Live link](https://jb-connect-ltd.netlify.app/)**
+**[Live link](https://japanese-business-website.netlify.app)**
 
 ## **Project Title**
 
-JB Connect Ltd. It's a Frontend UI design.
+Japanese Business Portfolio site. It's a Frontend UI design.
 
 ## **Project Feature**
 
